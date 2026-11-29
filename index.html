@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boli Bahi · Shop ledger</title>
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+<header><strong><i class="mark" aria-hidden="true"></i> SHOP LEDGER</strong><time id="date"></time></header>
+<main>
+<section class="hero"><i class="thread" aria-hidden="true"></i><div><h1>BOLI<span class="inkdot">·</span>BAHI</h1><span class="hindi" lang="hi">बोली बही</span><p>Speak a sale, check the amount and save it to your daybook.</p></div>
+<div class="total"><span>Today's sales</span><strong id="total">₹0</strong><small id="count">0 entries</small></div></section>
+<div class="grid">
+<section class="card">
+<h2>Record a sale</h2>
+<label for="language">Speech language</label>
+<select id="language"><option value="en-IN">English (India)</option><option value="hi-IN">हिन्दी</option></select>
+<button id="listen" class="primary">● &nbsp; Speak a sale</button>
+<p id="status" role="status">Try “Tea 40 rupees cash” or “चाय ४० रुपये नकद”.</p>
+<form id="command"><label for="words">Transcript or typed command</label>
+<input id="words" autocomplete="off" placeholder="Tea 40 rupees cash">
+<button>Review command</button></form>
+<details><summary>Voice commands</summary><p>Say an item, amount in rupees and payment method (cash or UPI). To correct a sale, speak the whole line again. Say “save” or “जमा करो” to confirm, or “cancel” to discard.</p></details>
+</section>
+<section class="card receipt"><h2>Review slip</h2>
+<div id="empty">Speak a sale to fill this slip.</div>
+<div id="draft" hidden><div class="slip"><span id="item"></span><strong id="amount"></strong><span id="mode"></span></div>
+<button id="save" class="primary">Save sale</button><button id="discard">Discard</button></div>
+</section></div>
+<section class="history"><div class="row"><h2>Today's daybook</h2><span id="split"></span></div>
+<ul id="list"></ul><p id="hint"></p><button id="export" type="button">Download daybook</button></section>
+</main>
+<script type="module" src="app.js"></script>
+</body></html>
